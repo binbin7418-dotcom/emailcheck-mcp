@@ -1,0 +1,41 @@
+{
+  "author": "NewKwLab",
+  "bin": {
+    "emailcheck-mcp": "bin/emailcheck-mcp.js"
+  },
+  "bugs": {
+    "url": "https://github.com/binbin7418-dotcom/emailcheck-mcp/issues"
+  },
+  "description": "MCP server that verifies email addresses: syntax, domain typos, disposable domains, role accounts and MX records, with an optional 0-100 domain health score. Zero dependencies (Python 3 stdlib).",
+  "engines": {
+    "node": ">=14"
+  },
+  "files": [
+    "bin/",
+    "mcp_server.py",
+    "README.md",
+    "SETUP.md",
+    "LICENSE"
+  ],
+  "homepage": "https://newkwlab.com/email/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "email-validation",
+    "email-verification",
+    "disposable-email",
+    "signup",
+    "list-cleaning"
+  ],
+  "license": "MIT",
+  "name": "emailcheck-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/binbin7418-dotcom/emailcheck-mcp.git"
+  },
+  "scripts": {
+    "start": "node bin/emailcheck-mcp.js",
+    "test": "python3 tests/run_tests.py"
+  },
+  "version": "1.0.0"
+}
