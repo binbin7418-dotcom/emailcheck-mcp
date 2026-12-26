@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Check email lists before you send: syntax, MX, disposable and typo risk scored 0-100. Batch of 100 counts as one call, free 100/month. Free remote, no key, no install.",
+  "description": "Check email lists before you send: syntax, MX, disposable and typo risk scored 0-100. .",
   "name": "io.github.binbin7418-dotcom/emailcheck-diagnose",
   "packages": [
     {
