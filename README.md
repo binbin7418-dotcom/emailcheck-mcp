@@ -1,4 +1,4 @@
-> **Free Chrome Extension:** https://chromewebstore.google.com/detail/shopify-product-exporter/innpfdkhcoajoddbehlipcjjogfdhhfp · **$9 trial:** https://newkwlab.com/go/competitor-trial
+> **Bulk Email Checker:** https://newkwlab.com/email/bulk-email-checker/ · **RapidAPI:** https://rapidapi.com/binbin7418/api/emailcheck-email-verification-api?utm_source=github&utm_medium=readme&utm_campaign=emailcheck_mcp
 
 # EmailCheck — Bulk Email Risk Score for Agents
 
@@ -136,7 +136,7 @@ returns an empty shell.
 
 Get a key on RapidAPI — the hosted API is the
 [EmailCheck listing by NewKwLab](https://rapidapi.com/binbin7418/api/emailcheck-email-validation-api?utm_source=github&utm_medium=referral&utm_campaign=20261225-emailcheck-mcp),
-free tier 100 requests/month. Product page: https://newkwlab.com/email/
+free tier 100 requests/month. Product page: https://newkwlab.com/email/bulk-email-checker/
 
 ## Benchmark evidence
 
