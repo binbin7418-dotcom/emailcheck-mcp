@@ -1,3 +1,5 @@
+> **Free Chrome Extension:** https://chromewebstore.google.com/detail/shopify-product-exporter/innpfdkhcoajoddbehlipcjjogfdhhfp · **$9 trial:** https://newkwlab.com/go/competitor-trial
+
 # EmailCheck — Bulk Email Risk Score for Agents
 
 **Verify an email address before signup, import or sending** — syntax,
@@ -74,6 +76,7 @@ score from 0 to 100 — higher is healthier** — plus a `verdict` of
 decision field, the score shows how much headroom the address has, and
 `signals` names exactly what was deducted. Deductions come from risk
 signals such as a disposable domain, a role account, a likely domain
+
 typo, missing or Null MX records, a young domain, or catch-all risk
 (the domain's mail setup makes a catch-all configuration possible, so
 without SMTP probing the mailbox cannot be confirmed either way).
