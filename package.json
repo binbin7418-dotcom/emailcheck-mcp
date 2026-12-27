@@ -37,5 +37,4 @@
     "start": "node bin/emailcheck-mcp.js",
     "test": "python3 tests/run_tests.py"
   },
-  "version": "1.0.0"
-}
+  "version": "1.0.1"}
