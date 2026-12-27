@@ -17,7 +17,7 @@
     "SETUP.md",
     "LICENSE"
   ],
-  "homepage": "https://newkwlab.com/email/",
+  "homepage": "https://newkwlab.com/email/bulk-email-checker/",
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -37,4 +37,4 @@
     "start": "node bin/emailcheck-mcp.js",
     "test": "python3 tests/run_tests.py"
   },
-  "version": "1.0.2"}
+  "version": "1.0.3"}
