@@ -126,7 +126,7 @@ MCP endpoint and return the unscored verdict (`status`, `issues`,
 | Env var | Default | Meaning |
 |---|---|---|
 | `EMAILCHECK_RAPIDAPI_KEY` | *(unset = free mode)* | Your RapidAPI key for the EmailCheck listing |
-| `EMAILCHECK_RAPIDAPI_HOST` | `emailcheck-email-validation-api.p.rapidapi.com` | Gateway host; override if yours differs |
+| `EMAILCHECK_RAPIDAPI_HOST` | `emailcheck-email-verification-api.p.rapidapi.com` | Gateway host; override if yours differs |
 | `EMAILCHECK_RAPIDAPI_BASE` | `https://<host>` | Full API base URL override |
 | `EMAILCHECK_MCP_URL` | `https://emailcheck-api.pages.dev/mcp` | Free endpoint override |
 
@@ -135,7 +135,7 @@ says so in the result (`mode: "free-fallback"` with a note) — it never
 returns an empty shell.
 
 Get a key on RapidAPI — the hosted API is the
-[EmailCheck listing by NewKwLab](https://rapidapi.com/binbin7418/api/emailcheck-email-validation-api?utm_source=github&utm_medium=referral&utm_campaign=20261225-emailcheck-mcp),
+[EmailCheck listing by NewKwLab](https://rapidapi.com/binbin7418/api/emailcheck-email-verification-api?utm_source=github&utm_medium=referral&utm_campaign=20261225-emailcheck-mcp),
 free tier 100 requests/month. Product page: https://newkwlab.com/email/bulk-email-checker/
 
 ## Benchmark evidence

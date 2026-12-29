@@ -38,7 +38,7 @@ import urllib.error
 import urllib.request
 
 SERVER_NAME = "emailcheck"
-SERVER_VERSION = "1.0.0"
+SERVER_VERSION = '1.1.2'
 DEFAULT_PROTOCOL_VERSION = "2024-11-05"
 
 REMOTE_MCP_URL = os.environ.get(
@@ -47,7 +47,7 @@ REMOTE_MCP_URL = os.environ.get(
 RAPIDAPI_KEY = os.environ.get("EMAILCHECK_RAPIDAPI_KEY", "")
 RAPIDAPI_HOST = os.environ.get(
     "EMAILCHECK_RAPIDAPI_HOST",
-    "emailcheck-email-validation-api.p.rapidapi.com",
+    "emailcheck-email-verification-api.p.rapidapi.com",
 )
 RAPIDAPI_BASE = os.environ.get(
     "EMAILCHECK_RAPIDAPI_BASE", "https://" + RAPIDAPI_HOST
