@@ -16,7 +16,7 @@ python3 mcp_server.py
 
 ## Route B: deep mode with your RapidAPI key
 
-1. Subscribe to EmailCheck on RapidAPI: https://rapidapi.com/binbin7418/api/emailcheck-email-verification-api
+1. Subscribe to EmailCheck on RapidAPI: https://rapidapi.com/binbin7418/api/emailcheck-email-validation-api
 2. Copy your RapidAPI key.
 3. Set it in the environment and start the server:
 
