@@ -170,3 +170,4 @@ payload, and deep-failure fallback.
 ## License
 
 MIT
+ · **API.market:** https://api.market/store/visionwell/emailcheck
